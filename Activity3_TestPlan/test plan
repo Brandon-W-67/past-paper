@@ -1,0 +1,13 @@
+| Test number | Purpose of test | Test data | Expected result |
+| 1 | Test minimum number | 5 | Generates 5 characters. |
+| 2 | Test maximum number | 15 | Generates 15 characters. |
+| 3 | Test number too low | 3 | Displays an error and asks again. |
+| 4 | Test number too high | 20 | Displays an error and asks again. |
+| 5 | Test correct typing | `AbCdE` | 5 characters correct. |
+| 6 | Test incorrect typing | `12345` | 0 characters correct. |
+| 7 | Test partly correct typing | `AbC12` | 3 characters correct. |
+| 8 | Test no answer | Blank | 0 characters correct. |
+| 9 | Test typing time | Takes 5 seconds | Displays time taken to 2 decimal places. |
+| 10 | Test extra characters | `AbCdEFG` | Counts only the 5 matching characters. |
+
+if you would like the word document this is from i can send it, i was going to ss it but didnt know how to paste it :)
