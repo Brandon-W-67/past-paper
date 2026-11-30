@@ -1,0 +1,39 @@
+import random
+import string
+import time
+
+FirstName = input("please enter your fisrt name: ")
+
+LastName = input("please enter your last name: ")
+
+NumberOfCharacters = int(input("enter the number of the characters(5-15): "))
+
+while NumberOfCharacters < 5 or NumberOfCharacters > 15:
+    NumberOfCharacters = int(input("Invalid number, enter between 5 and 15: "))
+
+Characters = ""
+
+for Count in range(NumberOfCharacters):
+    Characters = Characters + random.choice(string.ascii_letters)
+
+print("Type these random characters as fast as possible:")
+print(Characters)
+
+StartTime = time.time()
+
+UserAnswer = input("enter them NOW: ")
+
+EndTime = time.time()
+
+TimeTaken = EndTime - StartTime
+
+Correct = 0
+
+for Count in range(NumberOfCharacters):
+    if Count < len(UserAnswer):
+        if UserAnswer[Count] == Characters[Count]:
+            Correct = Correct + 1
+
+print("Full name:", FirstName, LastName)
+print("Time taken:", round(TimeTaken, 2), "seconds")
+print("Characters correct:", Correct)
